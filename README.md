@@ -27,7 +27,6 @@ Verdant is a personal portfolio with a variable-font hero, a pinned scroll revea
 | Category | Personal portfolio website |
 | Type | Adapted design |
 | Adapted by | Zyberlane |
-| Inspired by | Robin Sebastian |
 | Status | Live |
 | Source Code | Private |
 
