@@ -4,7 +4,7 @@
 
 ### Pixels with a pulse.
 
-A dark, motion-driven personal portfolio for Dilux Lane, adapted by Zyberlane.
+A dark, motion-driven personal portfolio adapted by Zyberlane.
 
 [Live Website](https://dilux-lane-verdant-website-zyberlane.vercel.app) ·
 [Zyberlane](https://zyberlane.com)
@@ -17,7 +17,7 @@ A dark, motion-driven personal portfolio for Dilux Lane, adapted by Zyberlane.
 
 ## Overview
 
-Verdant is a personal portfolio with a variable-font hero, a pinned scroll reveal, alternating capsule cards, project carousels and a WebGL particle background. It presents the work of Dilux Lane across web, 3D and creative technology.
+Verdant is a personal portfolio with a variable-font hero, a pinned scroll reveal, alternating capsule cards, project carousels and a WebGL particle background. It presents work across web, 3D and creative technology.
 
 ## Project Details
 
