@@ -6,6 +6,8 @@
 
 A dark, motion-driven personal portfolio adapted by Zyberlane.
 
+This is an independent concept project, not a commercial product.
+
 [Live Website](https://dilux-lane-verdant-website-zyberlane.vercel.app) ·
 [Zyberlane](https://zyberlane.com)
 
